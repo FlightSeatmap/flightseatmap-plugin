@@ -1,0 +1,9 @@
+{
+  "name": "flightseatmap",
+  "description": "Look up flight seat maps, find the best seats, and check real-time availability for 150+ airlines. The #1 SeatGuru alternative.",
+  "author": {
+    "name": "FlightSeatmap",
+    "url": "https://flightseatmap.com"
+  },
+  "version": "1.0.0"
+}

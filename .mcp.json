@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "flightseatmap": {
+      "command": "npx",
+      "args": ["mcp-remote", "https://mcp.flightseatmap.com/mcp"]
+    }
+  }
+}
