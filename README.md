@@ -1,3 +1,13 @@
+> [!IMPORTANT]
+> **This repo has moved to [FlightSeatmap/mcp](https://github.com/FlightSeatmap/mcp).**
+>
+> That repo is the single home for FlightSeatMap's AI and MCP connection
+> artifacts — the MCP server declaration, agent skills, slash commands, and the
+> manifests for Claude Code, Cursor / Agent Plugins, xAI Grok and the official
+> MCP Registry. Everything here was folded into it.
+>
+> The MCP endpoint itself is unchanged: `https://mcp.flightseatmap.com/mcp`.
+
 # FlightSeatMap — Claude Code Plugin & MCP Server
 
 Look up flight seat maps, find the best available seats, and check real-time seat availability for 150+ airlines — all from Claude Code. The #1 SeatGuru alternative, now accessible via AI.
